@@ -15,7 +15,9 @@ Designing and building practical engineering systems that bridge hardware and so
   <a href="mailto:manikandan2505kumaran@gmail.com"><img src="https://img.shields.io/badge/Email-manikandan2505kumaran%40gmail.com-0F172A?style=flat-square&labelColor=0B1120&color=1E293B" alt="Email: manikandan2505kumaran@gmail.com" /></a>
 </p>
 
----
+<p>
+  <img src="./assets/divider.svg" alt="" />
+</p>
 
 ## About Me
 
@@ -32,6 +34,14 @@ Through industrial internships in electronics manufacturing and maintenance, hac
 
 ---
 
+## Areas of Interest
+
+<p>
+  <img src="./assets/focus-grid.svg" alt="Areas of Interest: Embedded Systems, Robotics and Automation, Computer Vision, Software Development" />
+</p>
+
+---
+
 ## Technical Skills
 
 <p>
@@ -45,16 +55,9 @@ Through industrial internships in electronics manufacturing and maintenance, hac
 | **Computer Vision & Robotics** | OpenCV, YOLO, Real-Time Object Detection, Object Tracking, Autonomous Path-Following Control |
 | **Developer Tools & Platforms** | Git, GitHub, VS Code, Arduino IDE, Netlify, MATLAB |
 
----
-
-## Areas of Interest
-
-- **Embedded Systems** — Microcontroller firmware in C and Embedded C, sensor interfacing, closed-loop control logic, and board-level testing and debugging.
-- **Robotics & Automation** — Autonomous ground robotics combining sensor feedback, actuator control, and real-time decision logic for practical automation.
-- **Computer Vision** — Camera-based perception pipelines using Python, OpenCV, and YOLO for real-time object detection, spatial analysis, and tracking.
-- **Software Development** — Structured frontend architecture, relational data modeling, and responsive web applications built with HTML, CSS, JavaScript, and Git workflows.
-
----
+<p>
+  <img src="./assets/divider.svg" alt="" />
+</p>
 
 ## Featured Engineering Projects
 
@@ -64,7 +67,10 @@ Through industrial internships in electronics manufacturing and maintenance, hac
 An AI-driven robotics system built to detect and track target objects in real time using camera input and computer vision inference (`Camera Input -> Image Processing -> YOLO Detection -> Object Tracking`), supporting autonomous robotic movement toward tracked targets.
 
 - **Key Capabilities:** Real-time frame processing, YOLO-based object classification and localization, object position analysis, and robotics integration.
-- **Documentation:** [View Project Case Study](https://manikandank.netlify.app/ai-bot-details)
+
+<p>
+  <a href="https://manikandank.netlify.app/ai-bot-details" target="_blank"><img src="https://img.shields.io/badge/Project_Case_Study-View_Details-0F172A?style=flat-square&labelColor=0B1120&color=2563EB" alt="View AI Object Detection & Tracking Bot Case Study" /></a>
+</p>
 
 ---
 
@@ -74,7 +80,11 @@ An AI-driven robotics system built to detect and track target objects in real ti
 A role-based web application developed for **Internal Hackathon 2026 (IH-01: Smart Education)** to streamline classroom attendance and student academic planning. Includes both an interactive client-side prototype and a production-ready PostgreSQL relational schema (`schema.sql`).
 
 - **Key Capabilities:** Student and teacher role views, time-bound QR attendance token workflow, subject-wise attendance analytics, daily timetable, personalized study planner, and CSV report export.
-- **Links:** [GitHub Repository](https://github.com/Manikandan-ece/smartcurriculumattedance) | [Live Demo](https://manikandan-ece.github.io/smartcurriculumattedance/)
+
+<p>
+  <a href="https://manikandan-ece.github.io/smartcurriculumattedance/" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-Launch_App-0F172A?style=flat-square&labelColor=0B1120&color=2563EB" alt="Smart Curriculum Attendance Live Demo" /></a>
+  <a href="https://github.com/Manikandan-ece/smartcurriculumattedance" target="_blank"><img src="https://img.shields.io/badge/Source_Code-GitHub_Repo-0F172A?style=flat-square&labelColor=0B1120&color=1E293B" alt="Smart Curriculum Attendance Repository" /></a>
+</p>
 
 ---
 
@@ -84,7 +94,10 @@ A role-based web application developed for **Internal Hackathon 2026 (IH-01: Sma
 An Arduino-based embedded hardware system that monitors ambient light differentials through Light Dependent Resistor (LDR) sensors to automatically adjust solar panel orientation for improved sunlight alignment.
 
 - **Key Capabilities:** Analog sensor polling, threshold-based actuator control in Embedded C, and closed-loop solar tracking behavior.
-- **Overview:** [Featured on Portfolio](https://manikandank.netlify.app/#projects) *(Hardware build)*
+
+<p>
+  <a href="https://manikandank.netlify.app/#projects" target="_blank"><img src="https://img.shields.io/badge/Hardware_Build-View_on_Portfolio-0F172A?style=flat-square&labelColor=0B1120&color=1E293B" alt="Solar Tracking System Overview" /></a>
+</p>
 
 ---
 
@@ -94,7 +107,10 @@ An Arduino-based embedded hardware system that monitors ambient light differenti
 An autonomous mobile robot developed with an Arduino microcontroller and infrared (IR) sensor array to detect track boundaries and follow predefined paths reliably.
 
 - **Key Capabilities:** Multi-sensor line detection, real-time motor control logic in C, and embedded hardware calibration.
-- **Overview:** [Documented in Portfolio Repository](https://github.com/Manikandan-ece/portfolio#readme) *(Hardware build)*
+
+<p>
+  <a href="https://github.com/Manikandan-ece/portfolio#readme" target="_blank"><img src="https://img.shields.io/badge/Hardware_Build-Project_Summary-0F172A?style=flat-square&labelColor=0B1120&color=1E293B" alt="Line Following Bot Summary" /></a>
+</p>
 
 ---
 
@@ -103,9 +119,14 @@ An autonomous mobile robot developed with an Arduino microcontroller and infrare
 
 A responsive personal portfolio website engineered from scratch with semantic HTML, modular CSS, and vanilla JavaScript to document academic milestones, industrial internships, engineering projects, and certifications.
 
-- **Links:** [GitHub Repository](https://github.com/Manikandan-ece/portfolio) | [Live Website](https://manikandank.netlify.app)
+<p>
+  <a href="https://manikandank.netlify.app" target="_blank"><img src="https://img.shields.io/badge/Live_Website-manikandank.netlify.app-0F172A?style=flat-square&labelColor=0B1120&color=2563EB" alt="Live Portfolio Website" /></a>
+  <a href="https://github.com/Manikandan-ece/portfolio" target="_blank"><img src="https://img.shields.io/badge/Source_Code-GitHub_Repo-0F172A?style=flat-square&labelColor=0B1120&color=1E293B" alt="Portfolio GitHub Repository" /></a>
+</p>
 
----
+<p>
+  <img src="./assets/divider.svg" alt="" />
+</p>
 
 ## Technical Experience and Learning
 
@@ -125,7 +146,9 @@ A responsive personal portfolio website engineered from scratch with semantic HT
 - **Workshops & Symposia** — *UAV Engineering: You Can Fly* Workshop; National Level Technical Symposium *JIGGYASA* (PTU).
 - **Language Credential** — French *DELF A1*.
 
----
+<p>
+  <img src="./assets/divider.svg" alt="" />
+</p>
 
 ## GitHub Statistics
 
@@ -151,7 +174,9 @@ A responsive personal portfolio website engineered from scratch with semantic HT
 | **B.Tech — Electronics and Communication Engineering** | Rajiv Gandhi College of Engineering and Technology<br>Affiliated with Pondicherry University | **2023 – 2027** *(Expected)*<br>CGPA: **7.67 / 10** *(up to 5th semester)* |
 | **Higher Secondary Education (12th Standard)** | Tamil Nadu State Board | **70.83%** |
 
----
+<p>
+  <img src="./assets/divider.svg" alt="" />
+</p>
 
 ## Portfolio, LinkedIn and Contact
 

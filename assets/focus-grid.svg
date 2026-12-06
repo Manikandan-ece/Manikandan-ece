@@ -1,0 +1,104 @@
+<svg width="900" height="224" viewBox="0 0 900 224" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Core Engineering Domains: Embedded Systems, Robotics and Automation, Computer Vision, Software Development">
+  <defs>
+    <style>
+      .card-title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 15px;
+        font-weight: 600;
+        fill: #F8FAFC;
+      }
+      .card-copy {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 12.5px;
+        font-weight: 400;
+        fill: #94A3B8;
+      }
+      .card-tag {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 10.5px;
+        font-weight: 500;
+        fill: #60A5FA;
+      }
+      .panel { opacity: 0; animation: cardIn 0.45s ease-out forwards; }
+      .p1 { animation-delay: 0.05s; }
+      .p2 { animation-delay: 0.14s; }
+      .p3 { animation-delay: 0.23s; }
+      .p4 { animation-delay: 0.32s; }
+      @keyframes cardIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .panel { opacity: 1; animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Card 1: Embedded Systems -->
+  <g class="panel p1">
+    <rect x="0.5" y="0.5" width="441" height="104" rx="7" fill="#0B1120" stroke="#1E293B" />
+    <path d="M 10 18 V 10 H 18" stroke="#38BDF8" stroke-width="1.2" />
+    <!-- MCU Chip Icon -->
+    <g transform="translate(22, 22)" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round">
+      <rect x="4" y="4" width="14" height="14" rx="2" fill="#0F172A" />
+      <rect x="8" y="8" width="6" height="6" rx="1" fill="#38BDF8" stroke="none" />
+      <line x1="8" y1="1" x2="8" y2="4" /><line x1="14" y1="1" x2="14" y2="4" />
+      <line x1="8" y1="18" x2="8" y2="21" /><line x1="14" y1="18" x2="14" y2="21" />
+      <line x1="1" y1="8" x2="4" y2="8" /><line x1="1" y1="14" x2="4" y2="14" />
+      <line x1="18" y1="8" x2="21" y2="8" /><line x1="18" y1="14" x2="21" y2="14" />
+    </g>
+    <text x="56" y="38" class="card-title">Embedded Systems</text>
+    <text x="56" y="60" class="card-copy">Microcontroller firmware in C &amp; Embedded C, sensor</text>
+    <text x="56" y="77" class="card-copy">interfacing, closed-loop control, and hardware debugging.</text>
+    <text x="56" y="95" class="card-tag">Arduino  /  Embedded C  /  Serial I/O  /  PCB Testing</text>
+  </g>
+
+  <!-- Card 2: Robotics & Automation -->
+  <g class="panel p2">
+    <rect x="458.5" y="0.5" width="441" height="104" rx="7" fill="#0B1120" stroke="#1E293B" />
+    <path d="M 468 18 V 10 H 476" stroke="#38BDF8" stroke-width="1.2" />
+    <!-- Robotics Path Icon -->
+    <g transform="translate(480, 22)" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="5" cy="17" r="3" fill="#0F172A" />
+      <circle cx="17" cy="5" r="3" fill="#0F172A" />
+      <path d="M 8 17 H 13 C 15.2 17 17 15.2 17 13 V 8" />
+      <circle cx="17" cy="5" r="1" fill="#38BDF8" stroke="none" />
+    </g>
+    <text x="514" y="38" class="card-title">Robotics &amp; Automation</text>
+    <text x="514" y="60" class="card-copy">Autonomous ground mobility, IR &amp; LDR sensor arrays,</text>
+    <text x="514" y="77" class="card-copy">motor actuation, and real-time path control logic.</text>
+    <text x="514" y="95" class="card-tag">Autonomous Bots  /  IR Sensors  /  Closed-Loop Control</text>
+  </g>
+
+  <!-- Card 3: Computer Vision -->
+  <g class="panel p3">
+    <rect x="0.5" y="119.5" width="441" height="104" rx="7" fill="#0B1120" stroke="#1E293B" />
+    <path d="M 10 137 V 129 H 18" stroke="#38BDF8" stroke-width="1.2" />
+    <!-- Vision Reticle Icon -->
+    <g transform="translate(22, 141)" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round">
+      <path d="M 2 7 V 2 H 7" /><path d="M 15 2 H 20 V 7" />
+      <path d="M 2 15 V 20 H 7" /><path d="M 15 20 H 20 V 15" />
+      <circle cx="11" cy="11" r="3.5" fill="#0F172A" />
+    </g>
+    <text x="56" y="157" class="card-title">Computer Vision</text>
+    <text x="56" y="179" class="card-copy">Camera-based perception pipelines for real-time object</text>
+    <text x="56" y="196" class="card-copy">detection, bounding-box tracking, and spatial analysis.</text>
+    <text x="56" y="214" class="card-tag">Python  /  OpenCV  /  YOLO  /  Real-Time Tracking</text>
+  </g>
+
+  <!-- Card 4: Software Development -->
+  <g class="panel p4">
+    <rect x="458.5" y="119.5" width="441" height="104" rx="7" fill="#0B1120" stroke="#1E293B" />
+    <path d="M 468 137 V 129 H 476" stroke="#38BDF8" stroke-width="1.2" />
+    <!-- Code Brackets Icon -->
+    <g transform="translate(480, 141)" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 8 5 L 2 11 L 8 17" />
+      <path d="M 14 5 L 20 11 L 14 17" />
+      <line x1="12" y1="4" x2="10" y2="18" stroke="#60A5FA" stroke-width="1.3" />
+    </g>
+    <text x="514" y="157" class="card-title">Software Development</text>
+    <text x="514" y="179" class="card-copy">Responsive web interfaces, relational SQL schemas, and</text>
+    <text x="514" y="196" class="card-copy">clean Git workflows deployed via modern web tooling.</text>
+    <text x="514" y="214" class="card-tag">JavaScript  /  HTML5  /  CSS3  /  SQL  /  Git  /  Netlify</text>
+  </g>
+</svg>

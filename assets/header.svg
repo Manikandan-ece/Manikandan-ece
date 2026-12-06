@@ -1,90 +1,164 @@
-<svg width="860" height="176" viewBox="0 0 860 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Manikandan K — Final-Year B.Tech ECE Student in Embedded Systems, Robotics, Computer Vision, and Software Development">
+<svg width="900" height="232" viewBox="0 0 900 232" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Manikandan K — Final-Year B.Tech Electronics and Communication Engineering Student">
   <defs>
-    <linearGradient id="bg-grad" x1="0" y1="0" x2="860" y2="176" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1120" />
+    <linearGradient id="canvas-bg" x1="0" y1="0" x2="900" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#0B1120" />
       <stop offset="100%" stop-color="#0F172A" />
     </linearGradient>
-    <linearGradient id="trace-grad" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.2" />
-      <stop offset="45%" stop-color="#3B82F6" stop-opacity="0.9" />
-      <stop offset="70%" stop-color="#38BDF8" stop-opacity="1" />
-      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0.2" />
+    <radialGradient id="subtle-depth" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 110) rotate(135) scale(260 160)">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bus-pulse" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.9" />
+      <stop offset="78%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0.15" />
     </linearGradient>
+    <linearGradient id="scan-beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.55" />
+    </linearGradient>
+    <clipPath id="vision-frame">
+      <rect x="646" y="42" width="204" height="120" rx="6" />
+    </clipPath>
     <style>
-      .title {
+      .name {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        font-size: 36px;
+        font-size: 38px;
         font-weight: 700;
         letter-spacing: -0.025em;
         fill: #F8FAFC;
         opacity: 0;
-        animation: riseIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        animation: fadeIn 0.55s ease-out forwards;
       }
-      .subtitle {
+      .degree {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        font-size: 15px;
+        font-size: 15.5px;
         font-weight: 500;
-        fill: #CBD5E1;
+        fill: #E2E8F0;
         opacity: 0;
-        animation: riseIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards;
+        animation: fadeIn 0.55s ease-out 0.1s forwards;
       }
-      .domain {
+      .tagline {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 13.5px;
+        font-weight: 400;
+        fill: #94A3B8;
+        opacity: 0;
+        animation: fadeIn 0.55s ease-out 0.2s forwards;
+      }
+      .mono-meta {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-        font-size: 12.5px;
+        font-size: 11.5px;
         font-weight: 500;
         fill: #60A5FA;
         opacity: 0;
-        animation: riseIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.22s forwards;
+        animation: fadeIn 0.55s ease-out 0.28s forwards;
       }
-      .signal-sweep {
-        stroke-dasharray: 180 626;
-        stroke-dashoffset: 806;
-        animation: sweep 5.5s linear infinite;
+      .trace-anim {
+        stroke-dasharray: 160 660;
+        stroke-dashoffset: 820;
+        animation: traceFlow 5.5s linear infinite;
       }
-      @keyframes riseIn {
+      .scan-line {
+        animation: scanSweep 4.5s ease-in-out infinite alternate;
+      }
+      .reticle-pulse {
+        animation: reticleBreath 3.5s ease-in-out infinite;
+      }
+      @keyframes fadeIn {
         from { opacity: 0; }
         to { opacity: 1; }
       }
-      @keyframes sweep {
+      @keyframes traceFlow {
         to { stroke-dashoffset: 0; }
       }
+      @keyframes scanSweep {
+        from { transform: translateY(0px); }
+        to { transform: translateY(88px); }
+      }
+      @keyframes reticleBreath {
+        0%, 100% { stroke-opacity: 0.45; }
+        50% { stroke-opacity: 0.95; }
+      }
       @media (prefers-reduced-motion: reduce) {
-        .title, .subtitle, .domain { opacity: 1; animation: none; }
-        .signal-sweep { animation: none; stroke-dasharray: none; stroke-dashoffset: 0; }
+        .name, .degree, .tagline, .mono-meta { opacity: 1; animation: none; }
+        .trace-anim { animation: none; stroke-dasharray: none; stroke-dashoffset: 0; }
+        .scan-line, .reticle-pulse { animation: none; }
       }
     </style>
   </defs>
 
-  <!-- Base surface -->
-  <rect x="0.5" y="0.5" width="859" height="175" rx="6" fill="url(#bg-grad)" stroke="#1E293B" />
+  <!-- Outer card frame -->
+  <rect x="0.5" y="0.5" width="899" height="231" rx="8" fill="url(#canvas-bg)" stroke="#1E293B" />
+  <rect x="0.5" y="0.5" width="899" height="231" rx="8" fill="url(#subtle-depth)" />
 
-  <!-- Subtle architectural grid lines -->
-  <line x1="0" y1="138" x2="860" y2="138" stroke="#1E293B" stroke-width="1" />
+  <!-- Corner ticks (Vantage engineering markers) -->
+  <path d="M 14 26 V 14 H 26" stroke="#38BDF8" stroke-width="1.5" />
+  <path d="M 874 14 H 886 V 26" stroke="#38BDF8" stroke-width="1.5" />
+  <path d="M 14 206 V 218 H 26" stroke="#38BDF8" stroke-width="1.5" />
+  <path d="M 874 218 H 886 V 206" stroke="#38BDF8" stroke-width="1.5" />
 
-  <!-- Corner ticks (Vantage engineering framing) -->
-  <path d="M12 22 V12 H22" stroke="#38BDF8" stroke-width="1.5" />
-  <path d="M838 12 H848 V22" stroke="#38BDF8" stroke-width="1.5" />
-  <path d="M12 154 V164 H22" stroke="#38BDF8" stroke-width="1.5" />
-  <path d="M838 164 H848 V154" stroke="#38BDF8" stroke-width="1.5" />
+  <!-- Left column: Editorial Typography -->
+  <text x="44" y="68" class="name">Manikandan K</text>
+  <text x="44" y="98" class="degree">Final-Year B.Tech Student — Electronics and Communication Engineering</text>
+  <text x="44" y="126" class="tagline">Hardware-software integration across microcontrollers, robotics, and vision pipelines.</text>
+  <text x="44" y="156" class="mono-meta">Embedded Systems  /  Robotics  /  Computer Vision  /  Software</text>
 
-  <!-- Typography -->
-  <text x="40" y="64" class="title">Manikandan K</text>
-  <text x="40" y="92" class="subtitle">Final-Year B.Tech Student — Electronics and Communication Engineering</text>
-  <text x="40" y="118" class="domain">Embedded Systems  |  Robotics  |  Computer Vision  |  Software Development</text>
+  <!-- Right column: Subtle Schematic & Vision Reticle Panel -->
+  <rect x="646" y="42" width="204" height="120" rx="6" fill="#080D1A" stroke="#1E293B" stroke-width="1" />
 
-  <!-- Subtle animated signal trace along lower channel -->
+  <!-- PCB bus traces feeding the right panel -->
+  <path d="M 594 74 H 622 L 634 86 H 646" stroke="#1E293B" stroke-width="1.25" />
+  <path d="M 606 102 H 646" stroke="#1E293B" stroke-width="1.25" />
+  <path d="M 594 130 H 622 L 634 118 H 646" stroke="#1E293B" stroke-width="1.25" />
+  <circle cx="594" cy="74" r="2.5" fill="#1E293B" stroke="#3B82F6" stroke-width="1" />
+  <circle cx="606" cy="102" r="2.5" fill="#1E293B" stroke="#38BDF8" stroke-width="1" />
+  <circle cx="594" cy="130" r="2.5" fill="#1E293B" stroke="#3B82F6" stroke-width="1" />
+
+  <!-- Subtle dot matrix inside schematic panel -->
+  <g fill="#1E293B">
+    <circle cx="668" cy="60" r="1.2" /><circle cx="694" cy="60" r="1.2" /><circle cx="720" cy="60" r="1.2" /><circle cx="746" cy="60" r="1.2" /><circle cx="772" cy="60" r="1.2" /><circle cx="798" cy="60" r="1.2" /><circle cx="824" cy="60" r="1.2" />
+    <circle cx="668" cy="84" r="1.2" /><circle cx="694" cy="84" r="1.2" /><circle cx="720" cy="84" r="1.2" /><circle cx="746" cy="84" r="1.2" /><circle cx="772" cy="84" r="1.2" /><circle cx="798" cy="84" r="1.2" /><circle cx="824" cy="84" r="1.2" />
+    <circle cx="668" cy="108" r="1.2" /><circle cx="694" cy="108" r="1.2" /><circle cx="720" cy="108" r="1.2" /><circle cx="746" cy="108" r="1.2" /><circle cx="772" cy="108" r="1.2" /><circle cx="798" cy="108" r="1.2" /><circle cx="824" cy="108" r="1.2" />
+    <circle cx="668" cy="132" r="1.2" /><circle cx="694" cy="132" r="1.2" /><circle cx="720" cy="132" r="1.2" /><circle cx="746" cy="132" r="1.2" /><circle cx="772" cy="132" r="1.2" /><circle cx="798" cy="132" r="1.2" /><circle cx="824" cy="132" r="1.2" />
+  </g>
+
+  <!-- Vision bounding reticle inside panel -->
+  <g class="reticle-pulse" stroke="#38BDF8" stroke-width="1.4">
+    <path d="M 702 74 V 64 H 712" />
+    <path d="M 784 64 H 794 V 74" />
+    <path d="M 702 128 V 138 H 712" />
+    <path d="M 784 138 H 794 V 128" />
+    <circle cx="748" cy="101" r="12" stroke="#3B82F6" stroke-width="1.2" stroke-dasharray="3 3" />
+    <line x1="742" y1="101" x2="754" y2="101" stroke="#38BDF8" stroke-width="1.2" />
+    <line x1="748" y1="95" x2="748" y2="107" stroke="#38BDF8" stroke-width="1.2" />
+  </g>
+
+  <!-- Subtle vertical scan sweep clipped to schematic panel -->
+  <g clip-path="url(#vision-frame)">
+    <g class="scan-line">
+      <rect x="646" y="42" width="204" height="24" fill="url(#scan-beam)" />
+      <line x1="646" y1="66" x2="850" y2="66" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.65" />
+    </g>
+  </g>
+
+  <!-- Bottom signal channel -->
+  <line x1="0" y1="184" x2="900" y2="184" stroke="#1E293B" stroke-width="1" />
   <path
-    d="M 40 154 L 320 154 L 336 146 L 348 161 L 360 144 L 372 158 L 382 154 L 820 154"
+    d="M 44 202 H 348 L 362 193 L 374 211 L 386 191 L 398 207 L 408 202 H 856"
     stroke="#1E293B"
-    stroke-width="1.5"
+    stroke-width="1.4"
     stroke-linecap="round"
     stroke-linejoin="round"
   />
   <path
-    class="signal-sweep"
-    d="M 40 154 L 320 154 L 336 146 L 348 161 L 360 144 L 372 158 L 382 154 L 820 154"
-    stroke="url(#trace-grad)"
-    stroke-width="1.75"
+    class="trace-anim"
+    d="M 44 202 H 348 L 362 193 L 374 211 L 386 191 L 398 207 L 408 202 H 856"
+    stroke="url(#bus-pulse)"
+    stroke-width="1.8"
     stroke-linecap="round"
     stroke-linejoin="round"
   />

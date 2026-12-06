@@ -1,0 +1,25 @@
+<svg width="900" height="14" viewBox="0 0 900 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="div-pulse" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .pulse-line {
+        stroke-dasharray: 140 760;
+        stroke-dashoffset: 900;
+        animation: glide 6s linear infinite;
+      }
+      @keyframes glide {
+        to { stroke-dashoffset: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-line { animation: none; stroke-dasharray: none; stroke-dashoffset: 0; opacity: 0.35; }
+      }
+    </style>
+  </defs>
+  <line x1="0" y1="7" x2="900" y2="7" stroke="#1E293B" stroke-width="1" />
+  <line class="pulse-line" x1="0" y1="7" x2="900" y2="7" stroke="url(#div-pulse)" stroke-width="1.5" />
+  <rect x="447" y="4" width="6" height="6" rx="1" fill="#0B1120" stroke="#38BDF8" stroke-width="1.2" />
+</svg>
