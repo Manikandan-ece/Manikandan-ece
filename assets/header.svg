@@ -1,0 +1,91 @@
+<svg width="860" height="176" viewBox="0 0 860 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Manikandan K — Final-Year B.Tech ECE Student in Embedded Systems, Robotics, Computer Vision, and Software Development">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="860" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="trace-grad" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.2" />
+      <stop offset="45%" stop-color="#3B82F6" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0.2" />
+    </linearGradient>
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 36px;
+        font-weight: 700;
+        letter-spacing: -0.025em;
+        fill: #F8FAFC;
+        opacity: 0;
+        animation: riseIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      .subtitle {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 15px;
+        font-weight: 500;
+        fill: #CBD5E1;
+        opacity: 0;
+        animation: riseIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards;
+      }
+      .domain {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12.5px;
+        font-weight: 500;
+        fill: #60A5FA;
+        opacity: 0;
+        animation: riseIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.22s forwards;
+      }
+      .signal-sweep {
+        stroke-dasharray: 180 626;
+        stroke-dashoffset: 806;
+        animation: sweep 5.5s linear infinite;
+      }
+      @keyframes riseIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes sweep {
+        to { stroke-dashoffset: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .title, .subtitle, .domain { opacity: 1; animation: none; }
+        .signal-sweep { animation: none; stroke-dasharray: none; stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Base surface -->
+  <rect x="0.5" y="0.5" width="859" height="175" rx="6" fill="url(#bg-grad)" stroke="#1E293B" />
+
+  <!-- Subtle architectural grid lines -->
+  <line x1="0" y1="138" x2="860" y2="138" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Corner ticks (Vantage engineering framing) -->
+  <path d="M12 22 V12 H22" stroke="#38BDF8" stroke-width="1.5" />
+  <path d="M838 12 H848 V22" stroke="#38BDF8" stroke-width="1.5" />
+  <path d="M12 154 V164 H22" stroke="#38BDF8" stroke-width="1.5" />
+  <path d="M838 164 H848 V154" stroke="#38BDF8" stroke-width="1.5" />
+
+  <!-- Typography -->
+  <text x="40" y="64" class="title">Manikandan K</text>
+  <text x="40" y="92" class="subtitle">Final-Year B.Tech Student — Electronics and Communication Engineering</text>
+  <text x="40" y="118" class="domain">Embedded Systems  |  Robotics  |  Computer Vision  |  Software Development</text>
+
+  <!-- Subtle animated signal trace along lower channel -->
+  <path
+    d="M 40 154 L 320 154 L 336 146 L 348 161 L 360 144 L 372 158 L 382 154 L 820 154"
+    stroke="#1E293B"
+    stroke-width="1.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    class="signal-sweep"
+    d="M 40 154 L 320 154 L 336 146 L 348 161 L 360 144 L 372 158 L 382 154 L 820 154"
+    stroke="url(#trace-grad)"
+    stroke-width="1.75"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
