@@ -21,16 +21,11 @@ Designing and building practical engineering systems that bridge hardware and so
 
 ## About Me
 
-I am a final-year B.Tech undergraduate in **Electronics and Communication Engineering** at Rajiv Gandhi College of Engineering and Technology (Pondicherry University), graduating in **2027**. My coursework and engineering builds sit at the intersection of **embedded hardware, autonomous robotics, computer vision, and software development**.
+<p>
+  <img src="./assets/bio-card.svg?v=1" alt="About Manikandan K: Final-year B.Tech Electronics and Communication Engineering student at Rajiv Gandhi College of Engineering and Technology (Pondicherry University, 2023–2027, CGPA 7.67/10), focused on Embedded Systems, Robotics, Computer Vision, and Software Development." />
+</p>
 
-Through industrial internships in electronics manufacturing and maintenance, hackathon prototyping, and university hardware systems, I focus on writing clean, dependable code and translating circuit-level concepts into working prototypes. I am actively seeking **internship and entry-level engineering opportunities** across embedded systems, robotics, computer vision, and software engineering.
-
-| Profile | Details |
-| :--- | :--- |
-| **Degree** | B.Tech in Electronics and Communication Engineering (2023 – 2027) |
-| **Core Focus** | Embedded Systems, Robotics, Computer Vision, Software Development |
-| **Primary Stack** | Python, C, Embedded C, JavaScript, HTML5, CSS3, OpenCV |
-| **Live Portfolio** | [manikandank.netlify.app](https://manikandank.netlify.app) |
+I am a final-year B.Tech undergraduate in **Electronics and Communication Engineering** at Rajiv Gandhi College of Engineering and Technology (Pondicherry University), graduating in **2027**. Through industrial internships in electronics manufacturing and maintenance, hackathon prototyping, and university hardware builds, I focus on writing clean code and translating circuit-level concepts into working prototypes—actively seeking **internship and entry-level engineering opportunities** across embedded systems, robotics, computer vision, and software engineering.
 
 ---
 
