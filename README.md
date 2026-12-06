@@ -1,5 +1,5 @@
 <p>
-  <img src="./assets/header.svg" alt="Manikandan K — Final-Year B.Tech ECE Student in Embedded Systems, Robotics, Computer Vision, and Software Development" />
+  <img src="./assets/header.svg?v=2" alt="Manikandan K — Final-Year B.Tech ECE Student in Embedded Systems, Robotics, Computer Vision, and Software Development" />
 </p>
 
 <p>
@@ -16,7 +16,7 @@ Designing and building practical engineering systems that bridge hardware and so
 </p>
 
 <p>
-  <img src="./assets/divider.svg" alt="" />
+  <img src="./assets/divider.svg?v=2" alt="" />
 </p>
 
 ## About Me
@@ -37,7 +37,7 @@ Through industrial internships in electronics manufacturing and maintenance, hac
 ## Areas of Interest
 
 <p>
-  <img src="./assets/focus-grid.svg" alt="Areas of Interest: Embedded Systems, Robotics and Automation, Computer Vision, Software Development" />
+  <img src="./assets/focus-grid.svg?v=2" alt="Areas of Interest: Embedded Systems, Robotics and Automation, Computer Vision, Software Development" />
 </p>
 
 ---
@@ -56,7 +56,7 @@ Through industrial internships in electronics manufacturing and maintenance, hac
 | **Developer Tools & Platforms** | Git, GitHub, VS Code, Arduino IDE, Netlify, MATLAB |
 
 <p>
-  <img src="./assets/divider.svg" alt="" />
+  <img src="./assets/divider.svg?v=2" alt="" />
 </p>
 
 ## Featured Engineering Projects
@@ -125,7 +125,7 @@ A responsive personal portfolio website engineered from scratch with semantic HT
 </p>
 
 <p>
-  <img src="./assets/divider.svg" alt="" />
+  <img src="./assets/divider.svg?v=2" alt="" />
 </p>
 
 ## Technical Experience and Learning
@@ -147,7 +147,7 @@ A responsive personal portfolio website engineered from scratch with semantic HT
 - **Language Credential** — French *DELF A1*.
 
 <p>
-  <img src="./assets/divider.svg" alt="" />
+  <img src="./assets/divider.svg?v=2" alt="" />
 </p>
 
 ## GitHub Statistics
@@ -155,12 +155,12 @@ A responsive personal portfolio website engineered from scratch with semantic HT
 <div align="center">
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Manikandan-ece&show_icons=true&hide_rank=true&card_width=350&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=38BDF8&border_color=2E343B" alt="Manikandan K GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Manikandan-ece&show_icons=true&hide_rank=true&card_width=350&line_height=27&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=38BDF8&border_color=2E343B" alt="Manikandan K GitHub Stats" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Manikandan-ece&layout=normal&card_width=350&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=2E343B" alt="Manikandan K Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Manikandan-ece&theme=github_dark" alt="Manikandan K Contribution Summary" />
+  <img src="https://streak-stats.demolab.com/?user=Manikandan-ece&background=0D1117&border=2E343B&stroke=2E343B&ring=38BDF8&fire=58A6FF&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=58A6FF&sideLabels=94A3B8&dates=94A3B8&card_width=706" alt="Manikandan K Contribution Streak" />
 </p>
 
 </div>
@@ -175,7 +175,7 @@ A responsive personal portfolio website engineered from scratch with semantic HT
 | **Higher Secondary Education (12th Standard)** | Tamil Nadu State Board | **70.83%** |
 
 <p>
-  <img src="./assets/divider.svg" alt="" />
+  <img src="./assets/divider.svg?v=2" alt="" />
 </p>
 
 ## Portfolio, LinkedIn and Contact
